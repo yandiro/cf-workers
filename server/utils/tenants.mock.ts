@@ -34,14 +34,14 @@ export const TENANTS: Record<string, Omit<TenantConfig, 'origin'>> = {
 
   // Using Cloudflare workers.dev domain
   // Only ONE workers.dev subdomain per app (qa-tulio doesn't work)
-  'dev-tulio.tulio-workers-test.workers.dev': { id: 'dev-tulio', name: 'Globex Inc', theme: {
-    primary: '#8b5cf6', secondary: '#64748b', bg: '#ffffff', text: '#111827',
-    fontFamily: "'Inter', sans-serif", fontUrl: INTER, radius: '8px',
-  } },
-  'qa-tulio.tulio-workers-test.workers.dev': { id: 'qa-tulio', name: 'Globex Inc', theme: {
-    primary: '#8b5cf6', secondary: '#64748b', bg: '#ffffff', text: '#111827',
-    fontFamily: "'Inter', sans-serif", fontUrl: INTER, radius: '8px',
-  } },
+  // 'dev-tulio.tulio-workers-test.workers.dev': { id: 'dev-tulio', name: 'Globex Inc', theme: {
+  //   primary: '#8b5cf6', secondary: '#64748b', bg: '#ffffff', text: '#111827',
+  //   fontFamily: "'Inter', sans-serif", fontUrl: INTER, radius: '8px',
+  // } },
+  // 'qa-tulio.tulio-workers-test.workers.dev': { id: 'qa-tulio', name: 'Globex Inc', theme: {
+  //   primary: '#8b5cf6', secondary: '#64748b', bg: '#ffffff', text: '#111827',
+  //   fontFamily: "'Inter', sans-serif", fontUrl: INTER, radius: '8px',
+  // } },
 
   /*
    * The folowing domains need a CNAME like this: https://photos.app.goo.gl/fPxx2xFW8VnykpYE6
